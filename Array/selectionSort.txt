@@ -7,7 +7,7 @@ function selectionSort(arr){
           {
               if(arr[j]<arr[minIndex])
                 {
-                    minIndex = i;
+                    minIndex = j;
                 }
           }
    //Swap if minIndex !== i
