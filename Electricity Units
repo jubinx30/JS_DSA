@@ -1,0 +1,22 @@
+//upto 100 units -> Rs 4/unit
+//101-200 -> Rs 6/unit
+//201-400 -> Rs 8/unit
+//more than 400 -> Rs 13/unit
+
+let units = Number(prompt("Enter the Electricity Units"));
+let amount = 0;
+if (unit>400){
+    amount += (unit-400) * 13
+    unit = 400
+    }
+if (unit>200 && unit<=400){
+    amount += (unit-200)*8
+    unit = 200
+    }
+if (unit >100 && unit<=200){
+    amount += (unit-100)*6
+    }
+amount += unit *4.2
+console.log("Your bill costs " + amount)
+
+  
